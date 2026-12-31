@@ -18,9 +18,10 @@ The [runner](../analysis/run.py) executes the [SQL notebook](../analysis/adoptio
 
 ```powershell
 & '.\.venv\Scripts\python.exe' .\analysis\run.py --results .\data\results.md
+& '.\.venv\Scripts\python.exe' .\analysis\sizing.py
 ```
 
-This writes each query and the rows it returned to a Markdown file. With the default dataset, the output is identical to the [published results](../analysis/results.md).
+The first command writes each query and the rows it returned to a Markdown file. With the default dataset, the output is identical to the [published results](../analysis/results.md). The second prints the [decision sizing](../analysis/sizing.py): contribution by product, the value and sampling range of the mobile gap, how long a fix would take to pay back, the share of the card's contribution that covers its running cost and what a test could detect with the pilot's accounts.
 
 ## Source files
 
