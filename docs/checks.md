@@ -1,6 +1,6 @@
 # Supporting checks
 
-These checks sit behind the adoption figures in the [README](../README.md). Each one changed a number I'd otherwise have reported.
+These checks sit behind the [findings](findings.md). Each one changed a number I'd otherwise have reported.
 
 ## Why not just compare clicks?
 
